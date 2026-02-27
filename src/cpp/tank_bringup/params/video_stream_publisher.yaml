@@ -1,0 +1,12 @@
+/**:
+  ros__parameters:
+    fps: 25
+    qos_overrides:
+      /parameter_events:
+        publisher:
+          depth: 1000
+          durability: volatile
+          history: keep_last
+          reliability: reliable
+    stream_url: http://192.168.4.1:81/stream
+    use_sim_time: false

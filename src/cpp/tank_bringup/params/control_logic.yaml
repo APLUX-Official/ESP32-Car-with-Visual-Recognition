@@ -1,0 +1,12 @@
+/**:
+  ros__parameters:
+    kd: 0.0
+    ki: 0.2
+    kp: 0.5
+    normal_speed: 60
+    slow_speed: 35
+    stop_speed: 30
+    use_sim_time: false
+    # normal_speed: 0
+    # slow_speed: 0
+    # stop_speed: 0. 

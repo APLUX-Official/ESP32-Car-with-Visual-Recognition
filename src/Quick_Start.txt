@@ -1,0 +1,12 @@
+echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
+colcon build
+. install/setup.bash
+
+----------------------------------------------------------
+ros2 launch tank_bringup tank_bringup.launch.py
+
+rqt
+Plugins（Options below）service caller
+service （Choose）toggle
+Change 0 to 1
+call

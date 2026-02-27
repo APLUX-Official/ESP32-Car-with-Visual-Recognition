@@ -1,0 +1,74 @@
+/**:
+  ros__parameters:
+    finish_line:
+      area_threshold_ratio: 0.05
+      blue_max_h: 140
+      blue_max_s: 255
+      blue_max_v: 255
+      blue_min_h: 100
+      blue_min_s: 100
+      blue_min_v: 100
+      roi_height_ratio: 10
+    lane_detection:
+      aspect_ratio_max: 5.0
+      aspect_ratio_min: 0.2
+      min_contour_area: 200.0
+      roi_height_ratio: 4
+      white_max_h: 180
+      white_max_s: 50
+      white_max_v: 255
+      white_min_h: 0
+      white_min_s: 0
+      white_min_v: 150
+      # ov2640
+      # white_max_h: 180
+      # white_max_s: 50
+      # white_max_v: 255
+      # white_min_h: 0
+      # white_min_s: 0
+      # white_min_v: 100
+      # ov3660
+      # white_max_h: 135
+      # white_max_s: 25
+      # white_max_v: 255
+      # white_min_h: 0
+      # white_min_s: 0
+      # white_min_v: 120
+    preprocess:
+      gaussian_blur_size: 5
+    qos_overrides:
+      /parameter_events:
+        publisher:
+          depth: 1000
+          durability: volatile
+          history: keep_last
+          reliability: reliable
+    traffic_light:
+      min_red_area: 2000
+      red_max_h1: 10
+      red_max_h2: 180
+      red_max_s: 255
+      red_max_v: 255
+      red_min_h1: 0
+      red_min_h2: 170
+      red_min_s: 50
+      red_min_v: 50
+      red_roi_height_ratio: 3
+    use_sim_time: false
+    zebra_detection:
+      area_threshold_ratio: 0.05
+      roi_height_ratio: 5
+      # ov2640
+      yellow_max_h: 35
+      yellow_max_s: 255
+      yellow_max_v: 255
+      yellow_min_h: 20
+      yellow_min_s: 100
+      yellow_min_v: 100
+      # ov3660
+      # yellow_max_h: 35
+      # yellow_max_s: 255
+      # yellow_max_v: 255
+      # yellow_min_h: 20
+      # yellow_min_s: 80
+      # yellow_min_v: 120
